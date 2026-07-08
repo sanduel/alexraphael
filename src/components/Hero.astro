@@ -1,6 +1,6 @@
 ---
-import { Image } from "astro:assets";
-import tourGroup from "../assets/tour-group.jpg";
+// Luma calendar embed — calendar ID is hard-coded in the iframe src below.
+// To regenerate: Luma → your calendar → Embed.
 ---
 
 <section class="px-6 pt-10 pb-16 md:pt-20 md:pb-24">
@@ -22,13 +22,17 @@ import tourGroup from "../assets/tour-group.jpg";
     </div>
 
     <div class="order-1 md:order-2">
-      <Image
-        src={tourGroup}
-        alt="Alex leading a walking tour group near Union Square on a clear winter day"
-        widths={[400, 800, 1200, 1800]}
-        sizes="(max-width: 768px) 100vw, 50vw"
-        class="w-full h-auto rounded-sm shadow-[0_20px_40px_-20px_rgba(0,0,0,0.25)]"
-      />
+      <iframe
+        src="https://luma.com/embed/calendar/cal-w8n3Ju74ePaouqq/events"
+        width="600"
+        height="450"
+        frameborder="0"
+        class="w-full h-[450px] rounded border border-ink/10"
+        style="border-radius: 4px;"
+        allowfullscreen
+        aria-hidden="false"
+        tabindex="0"
+        title="Alex Raphaël upcoming events on Luma"></iframe>
     </div>
   </div>
 </section>
