@@ -1,0 +1,16 @@
+---
+import { Image } from "astro:assets";
+import photo from "../assets/alex-stained-glass.jpg";
+---
+
+<section class="px-6 pb-16 md:pb-20">
+  <div class="max-w-3xl mx-auto">
+    <Image
+      src={photo}
+      alt="Alex Raphaël pointing at a historical marker during a walking tour"
+      widths={[600, 900, 1200, 1800]}
+      sizes="(max-width: 768px) 100vw, 768px"
+      class="w-full rounded-sm border border-ink/10 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.2)]"
+    />
+  </div>
+</section>

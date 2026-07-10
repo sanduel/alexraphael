@@ -1,38 +1,27 @@
 ---
-// Luma calendar embed — calendar ID is hard-coded in the iframe src below.
-// To regenerate: Luma → your calendar → Embed.
 ---
 
-<section class="px-6 pt-10 pb-16 md:pt-20 md:pb-24">
-  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 md:gap-16 items-center">
-    <div class="order-2 md:order-1">
-      <h1 class="text-5xl md:text-7xl leading-[1.05] tracking-tight">
-        Alex Raphaël
-      </h1>
-      <p class="mt-6 text-xl md:text-2xl font-serif italic text-ink/75 leading-snug">
-        Walking tours of New York's layered history.
-      </p>
+<section class="px-6 pt-20 pb-12 md:pt-32 md:pb-16 text-center">
+  <div class="max-w-3xl mx-auto">
+    <h1 class="text-6xl md:text-8xl leading-[1.0] tracking-tight">
+      Alex Raphaël
+    </h1>
+    <p class="mt-6 text-xl md:text-2xl font-serif italic text-ink/70 leading-snug">
+      Walking tours of New York's layered history.
+    </p>
+    <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a
+        href="#tours"
+        class="inline-flex items-center justify-center px-8 py-3.5 bg-accent text-bg text-sm uppercase tracking-[0.18em] rounded hover:opacity-75 transition"
+      >
+        Book a tour!
+      </a>
       <a
         href="#signup"
-        class="mt-10 inline-flex items-center gap-2 text-sm uppercase tracking-[0.18em] text-accent hover:opacity-70 transition"
+        class="inline-flex items-center justify-center px-8 py-3.5 border border-ink/25 text-ink/80 text-sm uppercase tracking-[0.18em] rounded hover:border-ink/50 hover:text-ink transition"
       >
-        <span>Subscribe for tour announcements</span>
-        <span aria-hidden="true">↓</span>
+        Subscribe
       </a>
-    </div>
-
-    <div class="order-1 md:order-2">
-      <iframe
-        src="https://luma.com/embed/calendar/cal-w8n3Ju74ePaouqq/events"
-        width="600"
-        height="450"
-        frameborder="0"
-        class="w-full h-[450px] rounded border border-ink/10"
-        style="border-radius: 4px;"
-        allowfullscreen
-        aria-hidden="false"
-        tabindex="0"
-        title="Alex Raphaël upcoming events on Luma"></iframe>
     </div>
   </div>
 </section>
